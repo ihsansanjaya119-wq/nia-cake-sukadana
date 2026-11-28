@@ -1,0 +1,171 @@
+/* ============================================================
+   KEDAI KUE NIA — style.css
+   Warna: krem hangat + cokelat + karamel (tema toko kue)
+   Font: Playfair Display (judul) + Poppins (isi)
+   ============================================================ */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --cream: #FFF8F0;
+  --cream-2: #FBEFE3;
+  --brown: #3E2723;
+  --brown-soft: #6D4C41;
+  --caramel: #C67B4E;
+  --caramel-dark: #A85F38;
+  --pink: #F5D5C8;
+  --white: #FFFFFF;
+  --shadow: 0 10px 30px rgba(62, 39, 35, 0.12);
+}
+
+html { scroll-behavior: smooth; } /* cadangan kalau Lenis gagal dimuat */
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: var(--cream);
+  color: var(--brown);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- Tombol ---------- */
+.btn {
+  display: inline-block;
+  background: var(--caramel);
+  color: var(--white);
+  padding: 13px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.btn:hover { background: var(--caramel-dark); transform: translateY(-2px); box-shadow: var(--shadow); }
+.btn-outline { background: transparent; color: var(--brown); border: 2px solid var(--brown); }
+.btn-outline:hover { background: var(--brown); color: var(--white); }
+.btn-small { padding: 9px 20px; font-size: 14px; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(255, 248, 240, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(62, 39, 35, 0.08);
+  transition: box-shadow .3s ease;
+}
+.navbar.scrolled { box-shadow: 0 4px 20px rgba(62, 39, 35, 0.12); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+.logo { font-family: 'Playfair Display', Georgia, serif; font-size: 26px; font-weight: 800; color: var(--brown); }
+.logo span { color: var(--caramel); }
+.nav-links { display: flex; gap: 32px; }
+.nav-links a { font-weight: 500; color: var(--brown-soft); transition: color .2s; }
+.nav-links a:hover { color: var(--caramel); }
+.hamburger { display: none; background: none; border: none; font-size: 26px; cursor: pointer; color: var(--brown); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 150px 0 90px; background: linear-gradient(180deg, var(--cream) 0%, var(--cream-2) 100%); }
+.hero-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+.hero-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px; line-height: 1.15; font-weight: 800; margin-bottom: 20px;
+}
+/* Bungkus tiap kata (dibuat oleh JS) — kata muncul dari bawah, satu per satu */
+.hero-title .word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 6px; margin-bottom: -6px; }
+.hero-title .word-inner { display: inline-block; }
+.hero-sub { font-size: 18px; color: var(--brown-soft); margin-bottom: 28px; max-width: 520px; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
+.hero-info { display: flex; gap: 36px; }
+.hero-info div { display: flex; flex-direction: column; }
+.hero-info strong { font-size: 24px; }
+.hero-info span { font-size: 13px; color: var(--brown-soft); }
+.hero-img img { border-radius: 24px; box-shadow: var(--shadow); width: 100%; height: 480px; object-fit: cover; }
+
+/* ---------- Section umum ---------- */
+section { padding: 90px 0; }
+.section-tag {
+  display: inline-block; color: var(--caramel); font-weight: 600;
+  letter-spacing: 2px; text-transform: uppercase; font-size: 13px; margin-bottom: 10px;
+}
+.section-title { font-family: 'Playfair Display', Georgia, serif; font-size: 38px; line-height: 1.2; margin-bottom: 16px; }
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+.section-head p { color: var(--brown-soft); }
+
+/* ---------- Tentang Kami ---------- */
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.about-img img { border-radius: 24px; box-shadow: var(--shadow); width: 100%; height: 460px; object-fit: cover; }
+.about-text p { color: var(--brown-soft); margin-bottom: 16px; }
+.about-list { list-style: none; margin-top: 20px; }
+.about-list li { padding: 8px 0; font-weight: 500; }
+
+/* ---------- Menu ---------- */
+.menu { background: var(--white); }
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.menu-card {
+  background: var(--cream); border-radius: 20px; overflow: hidden;
+  box-shadow: 0 4px 16px rgba(62, 39, 35, 0.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.menu-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.menu-card img { width: 100%; height: 210px; object-fit: cover; }
+.menu-body { padding: 20px 22px 24px; }
+.menu-body h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 21px; margin-bottom: 6px; }
+.menu-body p { font-size: 14px; color: var(--brown-soft); margin-bottom: 16px; min-height: 44px; }
+.menu-foot { display: flex; align-items: center; justify-content: space-between; }
+.price { font-weight: 700; font-size: 18px; color: var(--caramel-dark); }
+
+/* ---------- Keunggulan ---------- */
+.features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.feature { text-align: center; padding: 28px 18px; background: var(--white); border-radius: 20px; box-shadow: 0 4px 16px rgba(62, 39, 35, 0.06); }
+.feature-icon { font-size: 40px; margin-bottom: 12px; }
+.feature h3 { font-size: 18px; margin-bottom: 6px; }
+.feature p { font-size: 14px; color: var(--brown-soft); }
+
+/* ---------- Kontak ---------- */
+.contact { background: var(--cream-2); }
+.contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.contact-info p { color: var(--brown-soft); margin-bottom: 10px; }
+.contact-info .btn { margin-top: 16px; }
+.contact-form { background: var(--white); padding: 32px; border-radius: 20px; box-shadow: var(--shadow); }
+.contact-form h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; margin-bottom: 20px; }
+.contact-form label { display: block; font-weight: 500; font-size: 14px; margin-bottom: 16px; }
+.contact-form input, .contact-form textarea {
+  width: 100%; margin-top: 6px; padding: 12px 14px; font-family: inherit; font-size: 15px;
+  border: 1.5px solid #E8DCCF; border-radius: 12px; background: var(--cream); color: var(--brown);
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--caramel); }
+.contact-form .btn { width: 100%; }
+
+/* ---------- Footer ---------- */
+.footer { background: var(--brown); color: #EAD9C8; padding: 32px 0; text-align: center; }
+.footer-inner p { margin-bottom: 6px; font-size: 14px; }
+.footer-links a { color: #EAD9C8; }
+.footer-links a:hover { color: var(--pink); }
+
+/* ---------- Responsif (HP) ---------- */
+@media (max-width: 900px) {
+  .hero-inner, .about-inner, .contact-inner { grid-template-columns: 1fr; }
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-title { font-size: 40px; }
+  .hero-img img { height: 360px; }
+  .about-img img { height: 340px; }
+  .hero { padding-top: 120px; }
+}
+@media (max-width: 600px) {
+  .menu-grid, .features-grid { grid-template-columns: 1fr; }
+  .hero-title { font-size: 32px; }
+  .section-title { font-size: 28px; }
+  .nav-links {
+    display: none; position: absolute; top: 70px; left: 0; right: 0;
+    background: var(--cream); flex-direction: column; gap: 0;
+    border-bottom: 1px solid rgba(62, 39, 35, 0.1);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 14px 24px; border-top: 1px solid rgba(62, 39, 35, 0.06); }
+  .hamburger { display: block; }
+  .navbar .btn-small { display: none; }
+  section { padding: 64px 0; }
+}

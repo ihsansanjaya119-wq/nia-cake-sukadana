@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kedai Kue Nia — Kue Rumahan Fresh Setiap Hari</title>
+    <meta
+      name="description"
+      content="Kedai Kue Nia — jajanan tradisional fresh setiap hari: risol, klepon, onde-onde, dan aneka jajanan pasar. Pesan online, diantar sampai rumah."
+    />
+    <!-- Font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS kita sendiri (file style.css harus satu folder dengan file ini) -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">Kedai Kue <span>Nia</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#menu">Menu</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+        <a href="#menu" class="btn btn-small">Pesan Sekarang</a>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu">
+          &#9776;
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <!-- Judul ini akan muncul per kata saat halaman dibuka (GSAP + ScrollTrigger) -->
+          <h1 class="hero-title">
+            Kue Rumahan Fresh, Dibuat dengan Cinta Setiap Hari
+          </h1>
+          <p class="hero-sub">
+            Dari klepon sampai dadar gulung — semua dibuat fresh setiap pagi,
+            tanpa pengawet, dan bisa diantar sampai rumahmu.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn">Lihat Menu</a>
+            <a
+              href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20tanya-tanya%20dulu"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+              >Chat WhatsApp</a
+            >
+          </div>
+          <div class="hero-info">
+            <div><strong>25+</strong><span>Jenis Kue</span></div>
+            <div><strong>300+</strong><span>Pelanggan Puas</span></div>
+            <div><strong>4.8 ★</strong><span>Rating Google</span></div>
+          </div>
+        </div>
+        <div class="dadar-gulung-image">
+          <img src="images/dadar-gulung.jpg" alt="Aneka kue Kedai Kue Nia" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG KAMI ============ -->
+    <section class="about" id="tentang">
+      <div class="container about-inner">
+        <div class="about-img">
+          <img src="images/dapur.jpg" alt="Dapur Kedai Kue Nia" />
+        </div>
+        <div class="about-text reveal">
+          <span class="section-tag">Tentang Kami</span>
+          <h2 class="section-title">Dari Dapur Kecil, untuk Momen Besarmu</h2>
+          <p>
+            Kedai Kue Nia berawal dari hobi membuat kue di dapur rumah sejak
+            2025. Kini kami melayani puluhan hingga ratusan pelanggan setiap
+            bulan — dari jajanan harian untuk teman ngopi, sampai pesanan untuk
+            acara keluarga.
+          </p>
+          <p>
+            Kami hanya memakai bahan pilihan: Tepung , mentega segar, dan
+            buah-buahan pilihan. Tanpa pengawet, dan tanpa pemanis buatan.
+          </p>
+          <ul class="about-list">
+            <li>✔ Dikukus setiap pagi</li>
+            <li>✔ Bisa custom ucapan &amp; tema kue</li>
+            <li>✔ Antar gratis untuk area kota (min. belanja Rp100.000)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Menu Favorit</span>
+          <h2 class="section-title">Jajanan Tradisional Paling Laris</h2>
+          <p>Klik "Pesan" — pesananmu langsung masuk ke WhatsApp kami.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img src="images/risol.jpg" alt="Risol Sayur isi 10" />
+            <div class="menu-body">
+              <h3>Risol Sayur (isi 4)</h3>
+              <p>Risol sayur isi wortel dan kentang, kulit renyah keemasan.</p>
+              <div class="menu-foot">
+                <span class="price">Rp5.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Risol%20Sayur%20isi%2010%20(Rp25.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/onde-onde.jpg" alt="Onde-onde Wijen isi 10" />
+            <div class="menu-body">
+              <h3>Onde-onde Wijen (isi 5)</h3>
+              <p>
+                Onde-onde wijen isi kacang hijau, manis legit, renyah di luar.
+              </p>
+              <div class="menu-foot">
+                <span class="price">Rp10.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Onde-onde%20Wijen%20isi%2010%20(Rp20.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/nona-manis.jpg" alt="Nona Manis isi 10" />
+            <div class="menu-body">
+              <h3>Nona Manis (isi 4)</h3>
+              <p>Nona manis pandan isi santan, hijau lembut, manisnya pas.</p>
+              <div class="menu-foot">
+                <span class="price">Rp5.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Nona%20Manis%20isi%2010%20(Rp30.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/klepon.jpg" alt="Klepon isi 10" />
+            <div class="menu-body">
+              <h3>Klepon (isi 4)</h3>
+              <p>Klepon pandan isi gula merah, dibalur kelapa parut segar.</p>
+              <div class="menu-foot">
+                <span class="price">Rp5.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Klepon%20isi%2010%20(Rp20.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/kue-lapis.jpg" alt="Kue Lapis isi 10" />
+            <div class="menu-body">
+              <h3>Kue Lapis (isi 4)</h3>
+              <p>Kue lapis pelangi, legit dan kenyal, warna-warni cantik.</p>
+              <div class="menu-foot">
+                <span class="price">Rp4.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Kue%20Lapis%20isi%2010%20(Rp25.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/dadar-gulung.jpg" alt="Dadar Gulung isi 10" />
+            <div class="menu-body">
+              <h3>Dadar Gulung (isi 4)</h3>
+              <p>
+                Dadar gulung pandan isi unti kelapa gula merah, harum pandan.
+              </p>
+              <div class="menu-foot">
+                <span class="price">Rp5.000</span>
+                <a
+                  class="btn btn-small"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia%2C%20saya%20mau%20pesan%20Dadar%20Gulung%20isi%2010%20(Rp25.000)"
+                  >Pesan</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KEUNGGULAN ============ -->
+    <section class="features">
+      <div class="container features-grid">
+        <div class="feature reveal">
+          <div class="feature-icon">🍰</div>
+          <h3>Fresh Setiap Hari</h3>
+          <p>Dikukus pagi hari, tidak pernah stok kemarin.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon">🚚</div>
+          <h3>Antar Sampai Rumah</h3>
+          <p>Gratis ongkir area kota untuk belanja min. Rp100.000.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon">🎨</div>
+          <h3>Bisa Custom</h3>
+          <p>Tema, warna, dan ucapan bisa disesuaikan dengan acaramu.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon">💳</div>
+          <h3>Bayar Fleksibel</h3>
+          <p>Transfer, QRIS, atau bayar di tempat (COD).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="contact" id="kontak">
+      <div class="container contact-inner">
+        <div class="contact-info reveal">
+          <span class="section-tag">Kontak</span>
+          <h2 class="section-title">Mampir atau Pesan Online</h2>
+          <p>
+            📍 Jl. Sersan Abdullah, Provinsi Lampung, Kabupaten Lampung Timur,
+            Sukadana
+          </p>
+          <p>🕗 Senin–Sabtu: 08.00–20.00 | Minggu: 09.00–17.00</p>
+          <p>📱 WhatsApp: 0857-5898-1324</p>
+          <p>📸 Instagram: @nia_cake.sukadana</p>
+          <a
+            href="https://wa.me/6285758981324?text=Halo%20Kedai%20Kue%20Nia"
+            target="_blank"
+            rel="noopener"
+            class="btn"
+            >Chat WhatsApp</a
+          >
+        </div>
+        <form class="contact-form reveal" id="orderForm">
+          <h3>Pesan Cepat</h3>
+          <label
+            >Nama
+            <input type="text" id="nama" placeholder="Nama kamu" required />
+          </label>
+          <label
+            >Kue yang dipesan
+            <input
+              type="text"
+              id="pesanan"
+              placeholder="Contoh: Klepon x1"
+              required
+            />
+          </label>
+          <label
+            >Catatan (opsional)
+            <textarea
+              id="catatan"
+              rows="3"
+              placeholder="Contoh: tanpa kacang, untuk hari Sabtu"
+            ></textarea>
+          </label>
+          <button type="submit" class="btn">Kirim via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year">2026</span> Kedai Kue Nia — Dibuat dengan cinta dan
+          mentega. 🧈
+        </p>
+        <p class="footer-links">
+          <a href="#home">Home</a> · <a href="#tentang">Tentang Kami</a> ·
+          <a href="#menu">Menu</a> · <a href="#kontak">Kontak</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- ============ LIBRARY (CDN) ============ -->
+    <!-- GSAP + ScrollTrigger: animasi judul per kata & elemen saat discroll -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <!-- Lenis: smooth scroll (sesuai tips di video: GSAP + Lenis) -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <!-- JS kita sendiri -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
